@@ -15,9 +15,16 @@
 | Module | 主題 | 筆記 | 狀態 |
 |--------|------|------|------|
 | 1 | Overview of Basic Admin Console Functionality | [Module-01 v1.0](notes/Module-01_Admin-Console-Overview_v1.0.md) | ✅ |
-| 2 | — | — | ⬜ |
+| 2 | ChromeOS Security Processes | [Module-02 v1.0](notes/Module-02_ChromeOS-Security-Processes_v1.0.md) | ✅ |
+| 3 | Configure ChromeOS Policies | [Module-03 v1.0](notes/Module-03_Configure-ChromeOS-Policies_v1.0.md) | ✅ |
 
 > 每完成一個 Module,在這張表加一列。
+
+### 補充筆記
+
+| 主題 | 筆記 |
+|------|------|
+| ChromeOS vs Chromebook vs ChromeOS Flex | [v1.0](notes/ChromeOS_vs_Chromebook_vs_ChromeOS_Flex_v1.0.md) |
 
 ## 命名規則
 
