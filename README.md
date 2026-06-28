@@ -17,6 +17,8 @@
 | 1 | Overview of Basic Admin Console Functionality | [Module-01 v1.0](notes/Module-01_Admin-Console-Overview_v1.0.md) | ✅ |
 | 2 | ChromeOS Security Processes | [Module-02 v1.0](notes/Module-02_ChromeOS-Security-Processes_v1.0.md) | ✅ |
 | 3 | Configure ChromeOS Policies | [Module-03 v1.0](notes/Module-03_Configure-ChromeOS-Policies_v1.0.md) | ✅ |
+| 4 | Identity Management | [Module-04 v1.0](notes/Module-04_Identity-Management_v1.0.md) | ✅ |
+| 5 | ChromeOS Tenets | [Module-05 v1.0](notes/Module-05_ChromeOS-Tenets_v1.0.md) | ✅ |
 
 > 每完成一個 Module,在這張表加一列。
 
